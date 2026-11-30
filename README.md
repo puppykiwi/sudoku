@@ -86,7 +86,7 @@ make test
 
 ---
 
-## Scoring Formula
+## Scoring Guide
 
 $$\text{Final Score} = \max\left(100, \text{BasePoints} - (\text{TimeSeconds} \times 2) - (\text{Strikes} \times 300) - (\text{Hints} \times 250) + \text{Bonuses}\right)$$
 
